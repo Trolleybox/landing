@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@font-face {
+    font-family: "CHNO Pixel Code Pro";
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400;
+    src: url("/CHNOPixelCodePro-Regular.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Roboto Mono";
+    font-style: normal;
+    font-display: swap;
+    font-weight: 100 900;
+    src: url("/RobotoMono-Variable.woff2") format("woff2");
+}
