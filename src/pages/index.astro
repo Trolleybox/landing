@@ -4,7 +4,7 @@ import '../assets/app.css'
 
 <html
 	lang="en"
-	class="h-full bg-radial from-[#111116] to-[#0B0A0C]"
+	class="h-full bg-radial from-[#111116] to-[#0B0A0C] overflow-hidden"
 	style="background: #0B0A0C; color: white; font-family: 'Roboto Mono', monospace, monospace;"
 >
 <head>
@@ -18,7 +18,7 @@ import '../assets/app.css'
 	<link rel="preload" href="/CHNOPixelCodePro-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
 	<link rel="preload" href="/RobotoMono-Variable.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
 </head>
-<body class="h-full" style="filter: url('#svg_filter_noise');">
+<body class="h-full overflow-x-hidden overflow-y-hidden" style="filter: url('#svg_filter_noise');">
 <svg xmlns="http://www.w3.org/2000/svg" class="absolute -top-full -left-full">
 	<defs>
 		<filter id="svg_filter_noise" x="0" y="0" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
@@ -39,22 +39,6 @@ import '../assets/app.css'
 		</filter>
 	</defs>
 </svg>
-<div
-	class="absolute inset-5 md:inset-6 2xl:inset-8 *:h-0.5 *:w-4.5 md:*:h-0.75 md:*:w-9 2xl:*:h-1.5 2xl:*:w-14 *:bg-white"
-	aria-hidden="true"
->
-	<div class="absolute top-0 start-0.5 md:start-0.75 2xl:start-1.5"></div>
-	<div class="absolute top-0 start-0 origin-[0_2px] md:origin-[0_3px] 2xl:origin-[0_6px] rotate-90"></div>
-
-	<div class="absolute bottom-0 -translate-y-full start-0.5 md:start-0.75 2xl:start-1.5"></div>
-	<div class="absolute bottom-0 -start-0.5 md:-start-0.75 2xl:-start-1.5 origin-[0_-2px] md:origin-[0_-3px] 2xl:origin-[0_-6px] -rotate-90"></div>
-
-	<div class="absolute top-0 end-0.5 md:end-0.75 2xl:end-1.5"></div>
-	<div class="absolute top-0 end-0 origin-[100%_2px] md:origin-[100%_3px] 2xl:origin-[100%_6px] -rotate-90"></div>
-
-	<div class="absolute bottom-0 -translate-y-full end-0.5 md:end-0.75 2xl:end-1.5"></div>
-	<div class="absolute bottom-0 -end-0.5 md:-end-0.75 2xl:-end-1.5 origin-[100%_-2px] md:origin-[100%_-3px] 2xl:origin-[100%_-6px] rotate-90"></div>
-</div>
 <main class="h-full mx-auto grid place-content-center">
 	<h1 class="absolute top-5 md:top-6 2xl:top-8 left-1/2 -translate-x-1/2 flex flex-row items-center justify-center text-lg font-medium tracking-[-0.02em]">
 		<svg
@@ -75,23 +59,214 @@ import '../assets/app.css'
 	</h1>
 
 	<p
-		class="text-center uppercase text-[5rem]/[4rem] md:text-[8.75rem]/[6.675rem] 2xl:text-[10.5rem]/[normal]"
+		class="text-center uppercase -translate-y-1/2 xl:translate-y-0 text-[5rem]/[4rem] md:text-[8.75rem]/[6.675rem] 2xl:text-[10.5rem]/[normal]"
 		style="font-family: 'CHNO Pixel Code Pro', monospace, monospace;"
-	>Coming soon</p>
+	><span>Coming</span> <span>soon</span></p>
+
+	<div class="absolute top-1/2 left-1/2 -translate-y-1/10 md:-translate-y-1/5 -translate-x-1/2 lg:-translate-y-1/2" aria-hidden="true">
+		<svg class="h-90 w-auto max-h-[90vh] max-h-[90dvh] md:h-160 xl:h-180 2xl:h-260" width="693" height="391" viewBox="0 0 693 391" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path d="M344.873 57.2069C345.291 57.067 345.743 57.0652 346.162 57.2017L460.46 94.391L348.948 136.079L234.691 94.0479L344.873 57.2069Z" fill="url(#paint0_linear_294_11)"/>
+			<path d="M290.446 114.806L396.64 73.6327" stroke="url(#paint1_linear_294_11)" stroke-width="0.686229" stroke-linecap="round"/>
+			<path d="M290.275 114.12L395.268 73.461" stroke="url(#paint2_linear_294_11)" stroke-width="0.686229" stroke-linecap="round"/>
+			<g filter="url(#filter0_f_294_11)">
+				<ellipse cx="348.948" cy="264.061" rx="152" ry="55.5846" fill="url(#paint3_linear_294_11)"/>
+			</g>
+			<g filter="url(#filter1_f_294_11)">
+				<path d="M99.1601 294.77L246.013 256.169L357.011 306.264L226.113 373H17.1558V315.871L99.1601 294.77Z" fill="url(#paint4_radial_294_11)"/>
+			</g>
+			<g filter="url(#filter2_f_294_11)">
+				{/*blue*/}
+				<path d="M99.1601 294.77L246.013 256.169L357.011 306.264L226.113 373H17.1558V315.871L99.1601 294.77Z" fill="url(#paint5_linear_294_11)" fill-opacity="0.8" class="animate-pulse duration-[2s] ease-in-out" style="animation-duration: 10s;"/>
+			</g>
+			<g filter="url(#filter3_f_294_11)">
+				<path d="M600.622 294.77L453.769 256.169L342.772 306.264L473.67 373H682.626V315.871L600.622 294.77Z" fill="url(#paint6_linear_294_11)" fill-opacity="0.8"/>
+			</g>
+			<g filter="url(#filter4_f_294_11)">
+				{/*blue*/}
+				<ellipse cx="291.725" cy="269.198" rx="42.1684" ry="18.2957" transform="rotate(26.4098 291.725 269.198)" fill="#0B0BAA" class="animate-pulse duration-[2s] ease-in-out" style="animation-duration: 10s;"/>
+			</g>
+			<g filter="url(#filter5_f_294_11)">
+				<ellipse cx="291.925" cy="268.795" rx="25.1908" ry="17.8458" transform="rotate(26.4098 291.925 268.795)" fill="#030374"/>
+			</g>
+			<g filter="url(#filter6_f_294_11)">
+				<path d="M588.957 294.77L442.104 256.169L331.106 306.264L473.155 373H670.961V315.871L588.957 294.77Z" fill="url(#paint7_radial_294_11)"/>
+			</g>
+			<g filter="url(#filter7_f_294_11)">
+				{/*red*/}
+				<ellipse cx="40.8403" cy="17.7727" rx="40.8403" ry="17.7727" transform="matrix(-0.895636 0.444788 0.444788 0.895636 434.245 234.647)" fill="#A42316" class="animate-pulse duration-[2s] ease-in-out" style="animation-duration: 10s;"/>
+			</g>
+			<path d="M348.948 136.08L234.691 94.0481L237.584 258.122C237.598 258.92 238.072 259.638 238.8 259.964L348.948 309.352V136.08Z" fill="url(#paint8_linear_294_11)"/>
+			{/*blue*/}
+			<path d="M348.948 136.08L234.691 94.0481L237.584 258.122C237.598 258.92 238.072 259.638 238.8 259.964L348.948 309.352V136.08Z" fill="url(#paint9_linear_294_11)" fill-opacity="0.1" class="animate-pulse duration-[2s] ease-in-out" style="animation-duration: 10s;"/>
+			<g filter="url(#filter8_f_294_11)">
+				{/* red */}
+				<ellipse cx="27.6136" cy="18.4091" rx="27.6136" ry="18.4091" transform="matrix(-0.895636 0.444788 0.444788 0.895636 422.398 240.53)" fill="#BE2C1E" class="animate-pulse duration-[2s] ease-in-out" style="animation-duration: 10s;"/>
+			</g>
+			<path d="M349.119 136.079L460.46 94.5625L456.342 258.914L349.119 309.352V136.079Z" fill="url(#paint10_linear_294_11)"/>
+			{ /* red v */ }
+			<path d="M349.119 136.079L460.46 94.5625L456.342 258.914L349.119 309.352V136.079Z" fill="url(#paint11_linear_294_11)" fill-opacity="0.1" class="animate-pulse duration-[2s] ease-in-out" style="animation-duration: 10s;"/>
+			<path d="M349.119 135.82L235.034 94.2195" stroke="url(#paint12_linear_294_11)" stroke-width="0.686229" stroke-linecap="round"/>
+			<path d="M349.291 135.82L460.288 94.7342" stroke="url(#paint13_linear_294_11)" stroke-width="0.686229" stroke-linecap="round"/>
+			<path d="M349.119 309.352V136.079" stroke="url(#paint14_linear_294_11)" stroke-opacity="0.8" stroke-width="0.686229"/>
+			<g filter="url(#filter9_f_294_11)">
+				{/* red */}
+				<ellipse cx="54.6264" cy="17.6909" rx="54.6264" ry="17.6909" transform="matrix(-0.895636 0.444788 0.444788 0.895636 445.426 220.486)" fill="#BE2C1E" fill-opacity="0.1" class="animate-pulse duration-[2s] ease-in-out" style="animation-duration: 10s;"/>
+			</g>
+			<g filter="url(#filter10_f_294_11)">
+				{/*blue*/}
+				<ellipse cx="292.217" cy="264.225" rx="52.5766" ry="15.1024" transform="rotate(21.665 292.217 264.225)" fill="#0B0BAA" fill-opacity="0.1" class="animate-pulse duration-[2s] ease-in-out" style="animation-duration: 10s;"/>
+			</g>
+			<defs>
+				<filter id="filter0_f_294_11" x="128.325" y="139.854" width="441.245" height="248.415" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+					<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+					<feGaussianBlur stdDeviation="34.3115" result="effect1_foregroundBlur_294_11"/>
+				</filter>
+				<filter id="filter1_f_294_11" x="3.62396e-05" y="239.014" width="374.166" height="151.142" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+					<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+					<feGaussianBlur stdDeviation="8.57786" result="effect1_foregroundBlur_294_11"/>
+				</filter>
+				<filter id="filter2_f_294_11" x="6.86233" y="245.876" width="360.442" height="137.417" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+					<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+					<feGaussianBlur stdDeviation="5.14672" result="effect1_foregroundBlur_294_11"/>
+				</filter>
+				<filter id="filter3_f_294_11" x="332.478" y="245.876" width="360.442" height="137.417" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+					<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+					<feGaussianBlur stdDeviation="5.14672" result="effect1_foregroundBlur_294_11"/>
+				</filter>
+				<filter id="filter4_f_294_11" x="184.46" y="175.669" width="214.53" height="187.058" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+					<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+					<feGaussianBlur stdDeviation="34.3115" result="effect1_foregroundBlur_294_11"/>
+				</filter>
+				<filter id="filter5_f_294_11" x="199.378" y="180.651" width="185.094" height="176.288" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+					<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+					<feGaussianBlur stdDeviation="34.3115" result="effect1_foregroundBlur_294_11"/>
+				</filter>
+				<filter id="filter6_f_294_11" x="313.95" y="239.014" width="374.166" height="151.142" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+					<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+					<feGaussianBlur stdDeviation="8.57786" result="effect1_foregroundBlur_294_11"/>
+				</filter>
+				<filter id="filter7_f_294_11" x="299.519" y="175.954" width="212.106" height="185.552" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+					<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+					<feGaussianBlur stdDeviation="34.3115" result="effect1_foregroundBlur_294_11"/>
+				</filter>
+				<filter id="filter8_f_294_11" x="345.484" y="214.427" width="120.741" height="109.745" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+					<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+					<feGaussianBlur stdDeviation="17.1557" result="effect1_foregroundBlur_294_11"/>
+				</filter>
+				<filter id="filter9_f_294_11" x="320.497" y="197.306" width="167.746" height="126.643" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+					<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+					<feGaussianBlur stdDeviation="17.1557" result="effect1_foregroundBlur_294_11"/>
+				</filter>
+				<filter id="filter10_f_294_11" x="208.721" y="205.959" width="166.991" height="116.533" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+					<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+					<feGaussianBlur stdDeviation="17.1557" result="effect1_foregroundBlur_294_11"/>
+				</filter>
+				<linearGradient id="paint0_linear_294_11" x1="460.182" y1="94.2409" x2="287.753" y2="-1.1818" gradientUnits="userSpaceOnUse">
+					<stop stop-color="#14161B"/>
+					<stop offset="1" stop-color="#111116"/>
+				</linearGradient>
+				<linearGradient id="paint1_linear_294_11" x1="292.019" y1="114.536" x2="396.034" y2="73.5716" gradientUnits="userSpaceOnUse">
+					<stop stop-color="#0A090A"/>
+					<stop offset="1" stop-color="#07080B"/>
+				</linearGradient>
+				<linearGradient id="paint2_linear_294_11" x1="291.505" y1="113.87" x2="395.519" y2="72.9057" gradientUnits="userSpaceOnUse">
+					<stop stop-color="#23222D"/>
+					<stop offset="1" stop-color="#1B1C22"/>
+				</linearGradient>
+				<linearGradient id="paint3_linear_294_11" x1="500.948" y1="264.061" x2="196.948" y2="264.061" gradientUnits="userSpaceOnUse">
+					<stop stop-color="#1B151A"/>
+					<stop offset="1" stop-color="#121323"/>
+				</linearGradient>
+				<radialGradient id="paint4_radial_294_11" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(187.083 314.585) rotate(90) scale(58.4152 169.927)">
+					<stop stop-color="#0C0C0F" stop-opacity="0"/>
+					<stop offset="1" stop-color="#0C0C15"/>
+				</radialGradient>
+				<linearGradient id="paint5_linear_294_11" x1="203.982" y1="243.817" x2="186.997" y2="299.23" gradientUnits="userSpaceOnUse">
+					<stop/>
+					<stop offset="1" stop-color="#0C0C0F" stop-opacity="0"/>
+				</linearGradient>
+				<linearGradient id="paint6_linear_294_11" x1="495.801" y1="243.817" x2="512.785" y2="299.23" gradientUnits="userSpaceOnUse">
+					<stop/>
+					<stop offset="1" stop-color="#0C0C0F" stop-opacity="0"/>
+				</linearGradient>
+				<radialGradient id="paint7_radial_294_11" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(501.033 314.585) rotate(90) scale(58.4152 169.927)">
+					<stop stop-color="#0C0C0F" stop-opacity="0"/>
+					<stop offset="1" stop-color="#0C0C15"/>
+				</radialGradient>
+				<linearGradient id="paint8_linear_294_11" x1="291.819" y1="94.0481" x2="291.819" y2="309.352" gradientUnits="userSpaceOnUse">
+					<stop stop-color="#08090B"/>
+					<stop offset="1" stop-color="#090910"/>
+				</linearGradient>
+				<linearGradient id="paint9_linear_294_11" x1="291.819" y1="127.159" x2="291.648" y2="282.933" gradientUnits="userSpaceOnUse">
+					<stop stop-color="#08090B" stop-opacity="0"/>
+					<stop offset="1" stop-color="#0B0BAA"/>
+				</linearGradient>
+				<linearGradient id="paint10_linear_294_11" x1="404.789" y1="94.5625" x2="404.789" y2="309.352" gradientUnits="userSpaceOnUse">
+					<stop stop-color="#0A0A0B"/>
+					<stop offset="1" stop-color="#0E0B10"/>
+				</linearGradient>
+				<linearGradient id="paint11_linear_294_11" x1="404.789" y1="94.5625" x2="404.789" y2="309.352" gradientUnits="userSpaceOnUse">
+					<stop stop-color="#0A0A0B" stop-opacity="0"/>
+					<stop offset="1" stop-color="#A42316"/>
+				</linearGradient>
+				<linearGradient id="paint12_linear_294_11" x1="347.889" y1="135.57" x2="243.875" y2="94.6054" gradientUnits="userSpaceOnUse">
+					<stop stop-color="#15141F"/>
+					<stop offset="1" stop-color="#13141A"/>
+				</linearGradient>
+				<linearGradient id="paint13_linear_294_11" x1="350.52" y1="135.57" x2="454.535" y2="94.6054" gradientUnits="userSpaceOnUse">
+					<stop stop-color="#23222D"/>
+					<stop offset="1" stop-color="#17181E"/>
+				</linearGradient>
+				<linearGradient id="paint14_linear_294_11" x1="349.619" y1="136.079" x2="349.619" y2="308.838" gradientUnits="userSpaceOnUse">
+					<stop stop-color="#13121D"/>
+					<stop offset="1" stop-color="#0B0B15"/>
+				</linearGradient>
+			</defs>
+		</svg>
+	</div>
 </main>
-<footer class="absolute bottom-5 md:bottom-6 2xl:bottom-8 left-1/2 -translate-x-1/2 flex flex-row items-center justify-center">
-	<svg class="h-5 w-3.5 me-2.5" viewBox="0 0 14 19" fill="none" xmlns="http://www.w3.org/2000/svg">
-		<path
-			d="M6.25 18.75H2.5V17.5H6.25V18.75ZM2.5 17.5H1.25V16.25H2.5V17.5ZM7.5 17.5H6.25V16.25H7.5V17.5ZM1.25 16.25H0V12.5H1.25V16.25ZM8.75 16.25H7.5V15H8.75V16.25ZM10 15H8.75V13.75H10V15ZM11.25 13.75H10V11.25H11.25V13.75ZM2.5 12.5H1.25V11.25H2.5V12.5ZM3.75 11.25H2.5V10H3.75V11.25ZM8.75 11.25H5V10H8.75V11.25ZM5 10H3.75V8.75H5V10ZM10 10H8.75V8.75H10V10ZM8.75 8.75H5V7.5H8.75V8.75ZM11.25 8.75H10V7.5H11.25V8.75ZM3.75 7.5H2.5V5H3.75V7.5ZM12.5 7.5H11.25V6.25H12.5V7.5ZM13.75 6.25H12.5V2.5H13.75V6.25ZM5 5H3.75V3.75H5V5ZM6.25 3.75H5V2.5H6.25V3.75ZM7.5 2.5H6.25V1.25H7.5V2.5ZM12.5 2.5H11.25V1.25H12.5V2.5ZM11.25 1.25H7.5V0H11.25V1.25Z"
-			fill="white"
-		/>
-	</svg>
+<footer class="absolute bottom-5 md:bottom-6 2xl:bottom-8 left-1/2 -translate-x-1/2">
 	<a
 		href="https://x.com/trolleybox"
 		rel="external"
 		class="text-sm font-medium xl:text-lg tracking-[-0.02em]"
-	>x.com/trolleybox
+	>
+		<svg class="h-5 w-3.5 inline" viewBox="0 0 14 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path
+				d="M6.25 18.75H2.5V17.5H6.25V18.75ZM2.5 17.5H1.25V16.25H2.5V17.5ZM7.5 17.5H6.25V16.25H7.5V17.5ZM1.25 16.25H0V12.5H1.25V16.25ZM8.75 16.25H7.5V15H8.75V16.25ZM10 15H8.75V13.75H10V15ZM11.25 13.75H10V11.25H11.25V13.75ZM2.5 12.5H1.25V11.25H2.5V12.5ZM3.75 11.25H2.5V10H3.75V11.25ZM8.75 11.25H5V10H8.75V11.25ZM5 10H3.75V8.75H5V10ZM10 10H8.75V8.75H10V10ZM8.75 8.75H5V7.5H8.75V8.75ZM11.25 8.75H10V7.5H11.25V8.75ZM3.75 7.5H2.5V5H3.75V7.5ZM12.5 7.5H11.25V6.25H12.5V7.5ZM13.75 6.25H12.5V2.5H13.75V6.25ZM5 5H3.75V3.75H5V5ZM6.25 3.75H5V2.5H6.25V3.75ZM7.5 2.5H6.25V1.25H7.5V2.5ZM12.5 2.5H11.25V1.25H12.5V2.5ZM11.25 1.25H7.5V0H11.25V1.25Z"
+				fill="white"
+			/>
+		</svg>
+
+		x.com/trolleybox
 	</a>
 </footer>
+<div
+	class="absolute inset-5 md:inset-6 2xl:inset-8 *:h-0.5 *:w-4.5 md:*:h-0.75 md:*:w-9 2xl:*:h-1.5 2xl:*:w-14 *:bg-white"
+	aria-hidden="true"
+>
+	<div class="absolute top-0 start-0.5 md:start-0.75 2xl:start-1.5"></div>
+	<div class="absolute top-0 start-0 origin-[0_2px] md:origin-[0_3px] 2xl:origin-[0_6px] rotate-90"></div>
+
+	<div class="absolute bottom-0 -translate-y-full start-0.5 md:start-0.75 2xl:start-1.5"></div>
+	<div class="absolute bottom-0 -start-0.5 md:-start-0.75 2xl:-start-1.5 origin-[0_-2px] md:origin-[0_-3px] 2xl:origin-[0_-6px] -rotate-90"></div>
+
+	<div class="absolute top-0 end-0.5 md:end-0.75 2xl:end-1.5"></div>
+	<div class="absolute top-0 end-0 origin-[100%_2px] md:origin-[100%_3px] 2xl:origin-[100%_6px] -rotate-90"></div>
+
+	<div class="absolute bottom-0 -translate-y-full end-0.5 md:end-0.75 2xl:end-1.5"></div>
+	<div class="absolute bottom-0 -end-0.5 md:-end-0.75 2xl:-end-1.5 origin-[100%_-2px] md:origin-[100%_-3px] 2xl:origin-[100%_-6px] rotate-90"></div>
+</div>
 </body>
 </html>
