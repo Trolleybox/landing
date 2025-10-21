@@ -31,10 +31,10 @@ import '../assets/app.css'
 		}*/
 	</style>
 </head>
-<body class="h-full overflow-x-hidden overflow-y-hidden w-full max-w-480 mx-auto" style="filter: url('#svg_filter_noise');">
-<svg xmlns="http://www.w3.org/2000/svg" class="absolute -top-full -left-full">
+<body class="h-full overflow-x-hidden overflow-y-hidden w-full max-w-480 mx-auto">
+<svg xmlns="http://www.w3.org/2000/svg" class="">
 	<defs>
-		<filter id="svg_filter_noise" x="0" y="0" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+		<filter id="svg_filter_noise" x="0" y="0"filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
 			<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
 			<feTurbulence type="fractalNoise" baseFrequency="1 1" stitchTiles="stitch" numOctaves="3" result="noise" seed="3312"/>
@@ -77,7 +77,7 @@ import '../assets/app.css'
 	> Coming <br/> soon</p>
 
 	<div class="absolute top-1/2 left-1/2 -translate-y-1/10 md:-translate-y-1/5 -translate-x-1/2" aria-hidden="true">
-		<svg class="h-90 w-auto max-h-[90vh] max-h-[90dvh] md:h-160 xl:h-180 2xl:h-195" width="693" height="391" viewBox="0 0 693 391" fill="none" xmlns="http://www.w3.org/2000/svg" style="mask-image: radial-gradient(circle at 50%, black 25%, transparent);">
+		<svg class="h-90 w-auto max-h-[90vh] max-h-[90dvh] md:h-160 xl:h-180 2xl:h-195" width="693" height="391" viewBox="0 0 693 391" fill="none" xmlns="http://www.w3.org/2000/svg" style="mask-image: linear-gradient(black 65%, transparent);">
 			<path d="M344.873 57.2069C345.291 57.067 345.743 57.0652 346.162 57.2017L460.46 94.391L348.948 136.079L234.691 94.0479L344.873 57.2069Z" fill="url(#paint0_linear_294_11)"/>
 			<path d="M290.446 114.806L396.64 73.6327" stroke="url(#paint1_linear_294_11)" stroke-width="0.686229" stroke-linecap="round"/>
 			<path d="M290.275 114.12L395.268 73.461" stroke="url(#paint2_linear_294_11)" stroke-width="0.686229" stroke-linecap="round"/>
@@ -249,7 +249,7 @@ import '../assets/app.css'
 		</svg>
 	</div>
 </main>
-<footer class="absolute bottom-5 md:bottom-6 2xl:bottom-8 left-1/2 -translate-x-1/2">
+<footer class="absolute bottom-5 md:bottom-6 2xl:bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-[0.5em]">
 	<a
 		href="https://x.com/trolleybox"
 		rel="external"
@@ -263,6 +263,33 @@ import '../assets/app.css'
 		</svg>
 
 		x.com/trolleybox
+	</a>
+	<a
+		href="https://x.com/nikzh"
+		rel="external"
+		class="text-sm font-medium xl:text-lg tracking-[-0.02em]"
+	>
+		<svg class="h-5 w-3.5 inline" viewBox="0 0 14 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path
+				d="M6.25 18.75H2.5V17.5H6.25V18.75ZM2.5 17.5H1.25V16.25H2.5V17.5ZM7.5 17.5H6.25V16.25H7.5V17.5ZM1.25 16.25H0V12.5H1.25V16.25ZM8.75 16.25H7.5V15H8.75V16.25ZM10 15H8.75V13.75H10V15ZM11.25 13.75H10V11.25H11.25V13.75ZM2.5 12.5H1.25V11.25H2.5V12.5ZM3.75 11.25H2.5V10H3.75V11.25ZM8.75 11.25H5V10H8.75V11.25ZM5 10H3.75V8.75H5V10ZM10 10H8.75V8.75H10V10ZM8.75 8.75H5V7.5H8.75V8.75ZM11.25 8.75H10V7.5H11.25V8.75ZM3.75 7.5H2.5V5H3.75V7.5ZM12.5 7.5H11.25V6.25H12.5V7.5ZM13.75 6.25H12.5V2.5H13.75V6.25ZM5 5H3.75V3.75H5V5ZM6.25 3.75H5V2.5H6.25V3.75ZM7.5 2.5H6.25V1.25H7.5V2.5ZM12.5 2.5H11.25V1.25H12.5V2.5ZM11.25 1.25H7.5V0H11.25V1.25Z"
+				fill="white"
+			/>
+		</svg>
+
+		x.com/nikzh
+	</a>
+	<a
+		href="mailto:nikzh@nikzh.com"
+		class="text-sm font-medium xl:text-lg tracking-[-0.02em]"
+	>
+		<svg class="h-5 w-3.5 inline" viewBox="0 0 14 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path
+				d="M6.25 18.75H2.5V17.5H6.25V18.75ZM2.5 17.5H1.25V16.25H2.5V17.5ZM7.5 17.5H6.25V16.25H7.5V17.5ZM1.25 16.25H0V12.5H1.25V16.25ZM8.75 16.25H7.5V15H8.75V16.25ZM10 15H8.75V13.75H10V15ZM11.25 13.75H10V11.25H11.25V13.75ZM2.5 12.5H1.25V11.25H2.5V12.5ZM3.75 11.25H2.5V10H3.75V11.25ZM8.75 11.25H5V10H8.75V11.25ZM5 10H3.75V8.75H5V10ZM10 10H8.75V8.75H10V10ZM8.75 8.75H5V7.5H8.75V8.75ZM11.25 8.75H10V7.5H11.25V8.75ZM3.75 7.5H2.5V5H3.75V7.5ZM12.5 7.5H11.25V6.25H12.5V7.5ZM13.75 6.25H12.5V2.5H13.75V6.25ZM5 5H3.75V3.75H5V5ZM6.25 3.75H5V2.5H6.25V3.75ZM7.5 2.5H6.25V1.25H7.5V2.5ZM12.5 2.5H11.25V1.25H12.5V2.5ZM11.25 1.25H7.5V0H11.25V1.25Z"
+				fill="white"
+			/>
+		</svg>
+
+		x.com/nikzh
 	</a>
 </footer>
 <div
